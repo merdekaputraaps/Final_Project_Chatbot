@@ -1,0 +1,20 @@
+name: chat-rag
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - streamlit
+      - gspread
+      - oauth2client
+      - sqlalchemy
+      - python-dotenv
+      - sentence-transformers
+      - numpy
+      - scikit-learn
+      - rapidfuzz
+      - PyPDF2
+      - openai
+      - requests
+      - tiktoken
